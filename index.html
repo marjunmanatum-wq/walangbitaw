@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Little Circle of Christmas 🎄</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="snow-container" id="snow"></div>
+    <div class="stars-container" id="stars"></div>
+
+    <!-- WELCOME SCREEN -->
+    <section class="welcome-screen" id="welcome">
+
+        <div class="moon">🌙</div>
+
+        <div class="stars">✦ ✧ ✦ ✧ ✦</div>
+
+        <div class="santa">🎅</div>
+
+        <h1>Merry Christmas!</h1>
+
+        <h2>To My Favorite Circle of Friends 💜</h2>
+
+        <p>
+            Another Christmas, another year of memories,
+            laughter, unforgettable moments, and friendship.
+            <br><br>
+            This little surprise is dedicated to all of you!
+        </p>
+
+        <button onclick="enterChristmas()">
+            Open Our Christmas Surprise 🎁
+        </button>
+
+        <div class="welcome-decoration">
+            🎄 ❄️ 💜 ⭐ 🎁
+        </div>
+
+    </section>
+
+
+    <!-- MAIN SCREEN -->
+    <section class="main-screen" id="main">
+
+        <div class="top-decoration">
+            ✨ ❄️ ✨
+        </div>
+
+        <h1>Our Little Circle of Christmas</h1>
+
+        <p class="subtitle">
+            One circle, countless memories,
+            and a friendship worth celebrating. 💜
+        </p>
+
+
+        <!-- FRIENDSHIP CIRCLE -->
+        <div class="friend-circle">
+
+            <div class="circle-glow"></div>
+
+            <!-- Center Christmas Tree -->
+            <div class="center-tree" onclick="showGroupMessage()">
+
+                🎄
+
+                <span>Click Me!</span>
+
+            </div>
+
+            <!-- Decorative Circle Members -->
+            <div class="friend f1">💜</div>
+            <div class="friend f2">🎅</div>
+            <div class="friend f3">⭐</div>
+            <div class="friend f4">🎁</div>
+            <div class="friend f5">❄️</div>
+            <div class="friend f6">🎄</div>
+
+        </div>
+
+
+        <!-- MESSAGE BOX -->
+        <div class="message-box" id="messageBox">
+
+            <div class="message-icon">💌</div>
+
+            <h2>A Little Christmas Note</h2>
+
+            <p id="messageText">
+
+                Every friendship has a story,
+                and ours is filled with beautiful memories.
+
+                <br><br>
+
+                Click the Christmas tree to read
+                a special message for everyone! 💜
+
+            </p>
+
+        </div>
+
+
+        <!-- GIFT SECTION -->
+        <div class="gift-section">
+
+            <h2>A Special Gift for Everyone</h2>
+
+            <p>
+                There's something waiting for our little circle!
+            </p>
+
+            <div class="gift" id="gift" onclick="unwrapGift()">
+
+                🎁
+
+            </div>
+
+            <p id="giftText">
+                Tap the gift to unwrap your surprise!
+            </p>
+
+        </div>
+
+
+        <!-- CHRISTMAS QUOTE -->
+        <div class="quote-box">
+
+            <h2>✨ A Little Reminder ✨</h2>
+
+            <p>
+                "The best Christmas presents aren't wrapped in boxes.
+                They're the people who make life more meaningful."
+            </p>
+
+            <span>— With love, for our circle 💜</span>
+
+        </div>
+
+
+        <!-- FOOTER -->
+        <footer>
+
+            <div class="footer-decoration">
+                🎄 ⭐ 🎄
+            </div>
+
+            <h3>Merry Christmas, Everyone! 💜</h3>
+
+            <p>
+                Made with love for our little circle of friends.
+            </p>
+
+            <p class="copyright">
+                © Christmas 2026
+            </p>
+
+        </footer>
+
+
+        <!-- BACK BUTTON -->
+        <button class="back-btn" onclick="goBack()">
+            ← Go Back
+        </button>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

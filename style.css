@@ -1,0 +1,697 @@
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+
+    background:
+        radial-gradient(circle at top, #43216b, transparent 50%),
+        linear-gradient(135deg, #10051f, #241044, #12051e);
+
+    color: white;
+
+    min-height: 100vh;
+
+    overflow-x: hidden;
+
+    text-align: center;
+}
+
+
+/* BACKGROUND SNOW */
+
+.snow-container {
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    z-index: 10;
+}
+
+.snowflake {
+    position: absolute;
+
+    top: -20px;
+
+    color: white;
+
+    animation: snowfall linear infinite;
+
+    opacity: 0.8;
+}
+
+@keyframes snowfall {
+
+    to {
+        transform: translateY(110vh);
+    }
+
+}
+
+
+/* STARS */
+
+.stars-container {
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    z-index: 0;
+}
+
+.star {
+    position: absolute;
+
+    color: gold;
+
+    animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+
+    from {
+        opacity: 0.2;
+        transform: scale(0.7);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1.3);
+    }
+
+}
+
+
+/* WELCOME SCREEN */
+
+.welcome-screen {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 25px;
+
+    position: relative;
+
+    z-index: 1;
+
+}
+
+.moon {
+
+    position: absolute;
+
+    top: 35px;
+
+    right: 50px;
+
+    font-size: 55px;
+
+    filter: drop-shadow(0 0 15px gold);
+
+}
+
+.stars {
+
+    color: gold;
+
+    font-size: 25px;
+
+    letter-spacing: 15px;
+
+    margin-bottom: 20px;
+
+    animation: twinkle 2s infinite alternate;
+
+}
+
+.santa {
+
+    font-size: 85px;
+
+    animation: bounce 2s infinite;
+
+}
+
+@keyframes bounce {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-18px) rotate(5deg);
+    }
+
+}
+
+
+h1 {
+
+    font-size: clamp(35px, 7vw, 55px);
+
+    color: #e6c6ff;
+
+    text-shadow: 0 0 20px #b65cff;
+
+    margin: 15px;
+
+}
+
+.welcome-screen h2 {
+
+    color: #ffd982;
+
+    margin-bottom: 15px;
+
+}
+
+.welcome-screen p {
+
+    max-width: 450px;
+
+    line-height: 1.8;
+
+    color: #e1d4f5;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* BUTTONS */
+
+button {
+
+    padding: 14px 25px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background: linear-gradient(45deg, #9b4dff, #d58aff);
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow: 0 0 20px #a94dff66;
+
+}
+
+button:hover {
+
+    transform: scale(1.08);
+
+    box-shadow: 0 0 30px #c084fc;
+
+}
+
+.welcome-decoration {
+
+    margin-top: 40px;
+
+    font-size: 30px;
+
+    letter-spacing: 10px;
+
+}
+
+
+/* MAIN SCREEN */
+
+.main-screen {
+
+    display: none;
+
+    min-height: 100vh;
+
+    padding: 40px 15px;
+
+    position: relative;
+
+    z-index: 1;
+
+}
+
+.subtitle {
+
+    color: #d8b9ff;
+
+    margin-bottom: 50px;
+
+    line-height: 1.8;
+
+}
+
+.top-decoration {
+
+    color: gold;
+
+    font-size: 25px;
+
+    margin-bottom: 10px;
+
+}
+
+
+/* FRIENDSHIP CIRCLE */
+
+.friend-circle {
+
+    position: relative;
+
+    width: 350px;
+
+    height: 350px;
+
+    max-width: 90vw;
+
+    margin: 0 auto 50px;
+
+    border: 2px dashed #c084fc88;
+
+    border-radius: 50%;
+
+    box-shadow: 0 0 30px #a855f733;
+
+}
+
+.circle-glow {
+
+    position: absolute;
+
+    inset: 20px;
+
+    border-radius: 50%;
+
+    border: 1px solid #ffd98255;
+
+    animation: rotateCircle 15s linear infinite;
+
+}
+
+@keyframes rotateCircle {
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+/* CENTER TREE */
+
+.center-tree {
+
+    position: absolute;
+
+    top: 50%;
+
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    font-size: 75px;
+
+    cursor: pointer;
+
+    animation: treeGlow 2s infinite alternate;
+
+    z-index: 2;
+
+    transition: 0.3s;
+
+}
+
+.center-tree:hover {
+
+    scale: 1.2;
+
+}
+
+.center-tree span {
+
+    display: block;
+
+    font-size: 12px;
+
+    color: gold;
+
+}
+
+@keyframes treeGlow {
+
+    from {
+        filter: drop-shadow(0 0 5px gold);
+    }
+
+    to {
+        filter: drop-shadow(0 0 25px #d8a5ff);
+    }
+
+}
+
+
+/* CIRCLE DECORATIONS */
+
+.friend {
+
+    position: absolute;
+
+    width: 75px;
+
+    height: 75px;
+
+    background: linear-gradient(135deg, #a855f7, #57258c);
+
+    border: 2px solid #f5d68a;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 28px;
+
+    cursor: default;
+
+    box-shadow: 0 0 20px #a855f788;
+
+    animation: float 3s ease-in-out infinite;
+
+}
+
+@keyframes float {
+
+    50% {
+        margin-top: -8px;
+    }
+
+}
+
+
+/* POSITIONS */
+
+.f1 {
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.f2 {
+    top: 17%;
+    right: -25px;
+}
+
+.f3 {
+    bottom: 17%;
+    right: -25px;
+}
+
+.f4 {
+    bottom: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.f5 {
+    bottom: 17%;
+    left: -25px;
+}
+
+.f6 {
+    top: 17%;
+    left: -25px;
+}
+
+
+/* MESSAGE BOX */
+
+.message-box {
+
+    max-width: 500px;
+
+    min-height: 180px;
+
+    padding: 30px;
+
+    margin: 0 auto 50px;
+
+    background: #ffffff12;
+
+    border: 1px solid #c084fc88;
+
+    border-radius: 20px;
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 0 25px #a855f733;
+
+    transition: 0.3s;
+
+}
+
+.message-icon {
+
+    font-size: 35px;
+
+    margin-bottom: 10px;
+
+}
+
+.message-box h2 {
+
+    color: #f4d58d;
+
+    margin-bottom: 15px;
+
+}
+
+.message-box p {
+
+    line-height: 1.9;
+
+    color: #e7d9f8;
+
+}
+
+
+/* GIFT SECTION */
+
+.gift-section {
+
+    margin: 50px 0;
+
+}
+
+.gift-section h2 {
+
+    color: #e6c6ff;
+
+    margin-bottom: 10px;
+
+}
+
+.gift-section p {
+
+    color: #d8b9ff;
+
+    margin-top: 10px;
+
+}
+
+.gift {
+
+    font-size: 90px;
+
+    cursor: pointer;
+
+    margin: 20px;
+
+    display: inline-block;
+
+    transition: 0.4s;
+
+    animation: giftFloat 2s infinite ease-in-out;
+
+}
+
+@keyframes giftFloat {
+
+    50% {
+        transform: translateY(-12px) rotate(5deg);
+    }
+
+}
+
+.gift:hover {
+
+    transform: scale(1.2) rotate(10deg);
+
+}
+
+
+/* QUOTE */
+
+.quote-box {
+
+    max-width: 500px;
+
+    margin: 50px auto;
+
+    padding: 30px;
+
+    background: linear-gradient(135deg, #ffffff12, #a855f722);
+
+    border: 1px solid #c084fc66;
+
+    border-radius: 20px;
+
+}
+
+.quote-box h2 {
+
+    color: gold;
+
+    margin-bottom: 20px;
+
+}
+
+.quote-box p {
+
+    line-height: 1.8;
+
+    color: #eadcf9;
+
+    font-style: italic;
+
+}
+
+.quote-box span {
+
+    display: block;
+
+    margin-top: 15px;
+
+    color: #d8b9ff;
+
+}
+
+
+/* FOOTER */
+
+footer {
+
+    color: #d2b5ed;
+
+    padding: 30px;
+
+    line-height: 2;
+
+}
+
+footer h3 {
+
+    color: #ffd982;
+
+}
+
+.footer-decoration {
+
+    font-size: 30px;
+
+    margin-bottom: 15px;
+
+}
+
+.copyright {
+
+    font-size: 12px;
+
+    opacity: 0.6;
+
+}
+
+
+/* BACK BUTTON */
+
+.back-btn {
+
+    margin: 20px;
+
+    background: #ffffff20;
+
+    border: 1px solid #c084fc;
+
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width: 450px) {
+
+    .friend-circle {
+
+        width: 290px;
+
+        height: 290px;
+
+    }
+
+    .friend {
+
+        width: 65px;
+
+        height: 65px;
+
+    }
+
+    .center-tree {
+
+        font-size: 60px;
+
+    }
+
+    .moon {
+
+        right: 20px;
+
+        top: 20px;
+
+        font-size: 35px;
+
+    }
+
+    .message-box {
+
+        padding: 20px;
+
+    }
+
+}
